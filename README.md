@@ -1,6 +1,13 @@
+<div align="center">
+  
 # I'm Fahad
 
-### Software Engineering Student | Backend Developer 
+### Software Engineering Student | Aspiring Backend AI Developer 
+
+
+<img src="https://readme-typing-svg.demolab.com/?lines=FAST-NUCES+Software+Engineering;Spring+Boot+%7C+Java+%7C+SQL;Microservices+%7C+Redis+%7C+RabbitMQ;Learning+Machine+Learning;Future+AI+Engineer&font=Fira+Code&center=true&width=650&height=45&color=7F5AF0&vCenter=true&size=20" />
+
+</div>
 
 I'm a Software Engineering student passionate about building scalable backend systems and AI-powered applications. I enjoy solving real-world problems through clean architecture, well-designed APIs, and intelligent automation.
 
@@ -8,14 +15,6 @@ Currently, I'm focusing on combining **Backend Development** with **Artificial I
 
 ---
 
-## 🚀 About Me
-
-- 🎓 Software Engineering Student
-- 💻 Backend Developer specializing in Java & Spring Boot
-- 🤖 Learning AI Engineering with Python
-- 🎯 Career Goal: Build scalable backend platforms and intelligent AI applications
-
----
 
 ## 🛠️ Tech Stack
 
@@ -61,3 +60,9 @@ I'm always interested in collaborating on backend systems, AI applications, and 
 📧 Email: fahadshoaib2005@gmail.com
 
 > *"Great software isn't just code—it's solving real problems with scalable and maintainable solutions."*
+
+
+Alongside my coursework, I'm focused on becoming an AI developer, currently learning <font color="#D8A7CA">**ML fundamentals, Deep learning and agentic AI concepts like LangGraph, LangChain, RAG and workflows**</font> to create real world AI solutions.
+
+<br>
+
