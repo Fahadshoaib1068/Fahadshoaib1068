@@ -5,7 +5,7 @@
 ### Software Engineering Student | Aspiring Backend AI Developer 
 
 
-<img src="https://readme-typing-svg.demolab.com/?lines=FAST-NUCES+Software+Engineering;Spring+Boot+%7C+Java+%7C+SQL;Microservices+%7C+Redis+%7C+RabbitMQ;Learning+Machine+Learning;Future+AI+Engineer&font=Fira+Code&center=true&width=650&height=45&color=7F5AF0&vCenter=true&size=20" />
+<img src="https://readme-typing-svg.demolab.com/?lines=FAST-NUCES+Software+Engineering;Spring+Boot+%7C+Java+%7C+SQL;Microservices+%7C+Redis+%7C+RabbitMQ;Learning+Machine+Learning;Future+AI+Engineer&font=Fira+Code&center=true&width=650&height=45&color=7F5AF0&vCenter=true&size=28" />
 
 </div>
 
