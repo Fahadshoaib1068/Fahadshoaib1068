@@ -62,7 +62,3 @@ I'm always interested in collaborating on backend systems, AI applications, and 
 > *"Great software isn't just code—it's solving real problems with scalable and maintainable solutions."*
 
 
-Alongside my coursework, I'm focused on becoming an AI developer, currently learning <font color="#D8A7CA">**ML fundamentals, Deep learning and agentic AI concepts like LangGraph, LangChain, RAG and workflows**</font> to create real world AI solutions.
-
-<br>
-
