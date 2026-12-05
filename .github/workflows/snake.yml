@@ -12,12 +12,25 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: Platane/snk/svg-only@v3
+      - uses: actions/setup-node@v4
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+          node-version: 20
+
+      - name: Install snake generator
+        run: npm install generate-snake-animation@3
+
+      - name: Make the snake slower
+        run: sed -i 's/stepDurationMs: 100/stepDurationMs: 200/' node_modules/generate-snake-animation/cli.js
+
+      - name: Generate snake
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node node_modules/generate-snake-animation/cli.js \
+            --github_user=${{ github.repository_owner }} \
+            --output=dist/github-contribution-grid-snake.svg \
+            --output=dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
