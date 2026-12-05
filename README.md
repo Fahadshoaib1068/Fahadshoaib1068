@@ -91,12 +91,8 @@ const fahad = {
 ## 📈 GitHub Activity
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Fahadshoaib1068&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fahadshoaib1068&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages"/>
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=Fahadshoaib1068&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="165" alt="GitHub statistics"/>
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="165" alt="Most used languages"/>
 </p>
 
 ---
