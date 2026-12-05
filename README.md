@@ -90,6 +90,8 @@ const fahad = {
 
 ## 📈 GitHub Activity
 
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D calendar of my GitHub contributions"/>
+
 <p align="center">
 <img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="165" alt="GitHub statistics"/>
 <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="165" alt="Most used languages"/>
@@ -104,3 +106,10 @@ I'm always interested in collaborating on backend systems, AI applications, and 
 [![Portfolio](https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=vercel&logoColor=white)](https://port-follio-six.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Fahad-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/muhammad-fahad-626148326/)
 [![Email](https://img.shields.io/badge/Email-fahadshoaib2005%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fahadshoaib2005@gmail.com)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fahadshoaib1068/Fahadshoaib1068/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fahadshoaib1068/Fahadshoaib1068/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/Fahadshoaib1068/Fahadshoaib1068/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
