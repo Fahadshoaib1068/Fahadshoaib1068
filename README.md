@@ -1,11 +1,10 @@
 <div align="center">
-  
+
 # I'm Fahad
 
-### Software Engineering Student | Aspiring Backend AI Developer 
+### Software Engineering Student @ FAST-NUCES | Aspiring AI Engineer
 
-
-<img src="https://readme-typing-svg.demolab.com/?lines=FAST-NUCES+Software+Engineer;Spring+Boot+%7C+Java+%7C+SQL;Microservices+%7C+Redis+%7C+RabbitMQ;Learning+AI/ML;Future+AI+Engineer&font=Fira+Code&center=true&width=650&height=45&color=7F5AF0&vCenter=true&size=24" />
+<img src="https://readme-typing-svg.demolab.com/?lines=FAST-NUCES+Software+Engineering+Student;Aspiring+AI+Engineer;Backend+%2B+AI+Developer&font=Fira+Code&center=true&width=650&height=45&color=7F5AF0&vCenter=true&size=24" alt="Typing banner" />
 
 </div>
 
@@ -15,43 +14,70 @@ Currently, I'm focusing on combining **Backend Development** with **Artificial I
 
 ---
 
+## 👨‍💻 Who I Am
 
-### Languages & Technologies
+```ts
+const fahad = {
+  title: "BS Software Engineering Student @ FAST-NUCES Islamabad",
+  goal: "AI Engineer with a strong backend foundation",
+  stack: ["Java", "Spring Boot", "Python", "SQL Server", "Docker", "Kubernetes",
+          "Redis", "RabbitMQ", "Jupyter", "React"],
+  focus: ["Microservices", "AI Agents", "LLM Applications", "System Design"],
+  openTo: ["Open Source", "Internships", "Collaboration"]
+}
+```
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
 
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![C++](https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-%2300A4EF.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 
-### Tools & Technologies
+### Backend & DevOps
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-%23FF6600.svg?style=for-the-badge&logo=rabbitmq&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-%23DC382D.svg?style=for-the-badge&logo=redis&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-%23000000.svg?style=for-the-badge&logo=fastapi&logoColor=white)
+
+### Frontend
+
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+
+### AI / Data
+
+![Jupyter](https://img.shields.io/badge/Jupyter-%23F37626.svg?style=for-the-badge&logo=jupyter&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+
+### Tools
+
 ![Postman](https://img.shields.io/badge/Postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-%2385EA2D.svg?style=for-the-badge&logo=swagger&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
-### 📌 Current Focus
+---
+
+## 📌 Current Focus
 
 - Enterprise Backend Development
 - Microservices Architecture
-- AI Agents
-- LLM Applications
+- AI Agents & LLM Applications
 - Workflow Automation
-- Docker
-- Clean Architecture
-- System Design
+- Docker & Kubernetes
+- Clean Architecture & System Design
 
----
-
-### 💡 Interests
+## 💡 Interests
 
 - Backend Engineering
 - Artificial Intelligence
@@ -62,12 +88,23 @@ Currently, I'm focusing on combining **Backend Development** with **Artificial I
 
 ---
 
-### 🤝 Let's Connect
+## 📈 GitHub Activity
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Fahadshoaib1068&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fahadshoaib1068&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages"/>
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Fahadshoaib1068&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+</p>
+
+---
+
+## 🤝 Let's Connect
 
 I'm always interested in collaborating on backend systems, AI applications, and open-source projects.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=vercel&logoColor=white)](https://port-follio-six.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Fahad-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/muhammad-fahad-626148326/)
-    [![Email](https://img.shields.io/badge/Email-fahadshoaib2005%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fahadshoaib2005@gmail.com)
-
-
-
+[![Email](https://img.shields.io/badge/Email-fahadshoaib2005%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fahadshoaib2005@gmail.com)
