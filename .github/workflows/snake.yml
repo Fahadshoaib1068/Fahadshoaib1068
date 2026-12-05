@@ -20,7 +20,8 @@ jobs:
         run: npm install generate-snake-animation@3
 
       - name: Make the snake slower
-        run: sed -i 's/stepDurationMs: 100/stepDurationMs: 200/' node_modules/generate-snake-animation/cli.js
+        run: |
+          sed -i 's/stepDurationMs: 100/stepDurationMs: 200/' node_modules/generate-snake-animation/cli.js
 
       - name: Generate snake
         env:
